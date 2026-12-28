@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-font-doctor"
+version = "1.0.0"
+description = "Check whether a font is safe for Arabic text: letters, joining, dots and marks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mustashar" }]
+dependencies = ["uharfbuzz>=0.37", "fonttools>=4.40", "brotli>=1.0", "numpy>=1.22"]
+
+[project.urls]
+Homepage = "https://github.com/mustashar-dz/arabic-font-doctor"
+
+[project.scripts]
+arabic-font-doctor = "arabic_font_doctor:main"
+
+[tool.setuptools]
+py-modules = ["arabic_font_doctor"]
